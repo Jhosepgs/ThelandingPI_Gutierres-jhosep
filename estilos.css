@@ -1,0 +1,21 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #3f4aa0;
+    color: white;
+}
+
+.cabecera{
+    position: sticky;
+    top: 0;
+    background: #262c42;
+    padding: 15px 0;
+    z-index: 1000;
+    border-bottom: 2px solid #ff2a8a;
+    box-shadow: 0 4px 15px rgba(255, 42, 138, 0,6);
+}
+
+.barra-navegacion{
+    display: flex;
+    justify-content: space-between;
+}
